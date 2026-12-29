@@ -1,0 +1,101 @@
+body{
+    padding-left: 200px;
+    padding-top: 95px;
+    padding-right: 24px;
+}
+p{
+    font-family: Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 180px;
+    height: 60px;
+    align-items: center;
+    padding-right: 10px;
+    border:1px solid rgb(122,122,122)
+}
+.house{
+    display: flex;
+    background-color: rgb(140, 240, 140);
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 30px;
+    margin-left: 10px;
+}
+.name1{
+    font-size: 14px;
+    color: white;
+    font-weight: bold;
+    margin-right: 10px;
+}
+.name2{
+    font-size: 14px;
+    color: rgb(239, 236, 236);
+}
+.left-side{
+    display: flex;
+    align-items: center;
+    width: 150px;
+}
+.notification-icon{
+    background: white;
+    margin-right: 20px;
+}
+.admin{
+    display: flex;
+    margin-left: 5px;
+}
+.admin-picture{
+    width: 34px;
+    height: 34px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+.sidebar{
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 180px;
+    bottom: 0;
+    border: 1px solid rgb(122, 122, 122);
+}
+.plot-manager{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon{
+    background-color: white;
+    margin-right: 8px; 
+}
+.div-management{
+    background-color: rgb(204, 202, 202);
+    padding: 10px 10px;
+    border-radius: 40px;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 15px;
+}
+.text-management{
+    text-align: center;
+    font-size: 15px;
+}
+.side-bar-sets{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.15s;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+.side-bar-sets:hover{
+    color: rgb(180, 245, 245);
+}
