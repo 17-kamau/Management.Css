@@ -27,7 +27,7 @@
         <div class="midheader">
             <div class="midheader-1">
                 <p class="midheader-text1-1">DashBoard Overview</p>
-                <p class="midheader-text1-2">GreenView Plots (Block A) &middot Nairobi</p>
+                <p class="midheader-text1-2">GreenView Plots (Block A) &middot; Nairobi</p>
             </div>
             <div class="midheader-2">
                 <p class="midheader-text-2">+Add Tenants / Units</p>
@@ -65,14 +65,24 @@
 
         <main>
             <section>
-                <div class="top-section">
+                <div class="table-container">
+                    <table class="table">
+                    <tr>
+                        <th colspan="5">
+                        <div class="top-section">
                 <div><p class="main-text1">Recent Tenant Billing</p>
                 <p class="main-text2">Current Month Billing Status</p></div>
                 <div class="status">
-                <p>All Statuses <select name="status" id=""></select></p>
+                <p>All Statuses <select name="status" id="">
+                    <option value="Paid">Paid</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Overdue">Overdue</option>
+                </select></p>
                 </div>
                 </div>
-                <table class="table">
+                        </th>
+                    </tr>
+                
                 <tr class="table-row-header">
                     <th>Unit</th>
                     <th>Tenant Name</th>
@@ -101,8 +111,8 @@
                     <td class="table-data">Kelvin Macharia</td>
                     <td class="table-data">Ksh 22,000</td>
                     <td><button class="table-paid-data" style="
-                    background-color: rgb(227, 227, 125);
-                    color: white;">Pending</button></td>
+                    background-color: #fef3c7;
+                    color: #92400e;">Pending</button></td>
                     <td><button class="table-data-bill">Update Bill</button></td>
                 </tr>
 
@@ -119,11 +129,12 @@
                     <td class="table-data">Erick Mitobio</td>
                     <td class="table-data">Ksh 24,000</td>
                     <td><button class="table-paid-data" style="
-                    background-color: #EF4444;
-                    color: white;">Overdue</button></td>
+                    background-color: #fee2e2;
+                    color: #991b1b;">Overdue</button></td>
                     <td><button class="table-data-bill">Update Bill</button></td>
                 </tr>
                 </table>
+                </div>
             </section>
         </main>
 
