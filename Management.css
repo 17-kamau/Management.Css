@@ -58,6 +58,54 @@ p{
     border-radius: 50%;
     margin-left: 10px;
 }
+.midheader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.midheader-2{
+    background-color: rgb(61, 61, 254);
+    padding: 10px 10px;
+    border-radius: 30px;
+    width: 160px;
+}
+.midheader-text1-1{
+    font-weight: bold;
+    font-size: 22px;
+}
+.midheader-text1-2{
+    font-size: 12px;
+}
+.midheader-text-2{
+    color: white;
+    text-align: center;
+}
+.kpi-cards{
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    background-color: #FFFFFF;
+    padding: 10px;
+    width: 180px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border: 1px solid #E5E7EB;
+}
+.kpi-text1{
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #6B7280
+}
+.kpi-text2{
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #111827;
+}
+.kpi-text3{
+    font-size: 12px;
+    color: #6B7280;
+}
 .sidebar{
     display: block;
     position: fixed;
@@ -71,31 +119,36 @@ p{
     display: flex;
     align-items: center;
     justify-content: center;
+    height: 53px;
 }
 .icon{
     background-color: white;
-    margin-right: 8px; 
+    margin-right: 8px;
+    margin-left: 8px; 
+    width: 25px;
+    height: 25px;
 }
 .div-management{
-    background-color: rgb(204, 202, 202);
-    padding: 10px 10px;
+    padding: 5px 5px;
     border-radius: 40px;
-    margin-left: 10px;
     margin-right: 10px;
-    margin-bottom: 15px;
+    margin-bottom: 5px;
 }
 .text-management{
-    text-align: center;
+    text-align: left;
     font-size: 15px;
+    color: rgb(175, 173, 173);
 }
 .side-bar-sets{
     display: flex;
     align-items: center;
-    justify-content: center;
     transition: color 0.15s;
     cursor: pointer;
     margin-bottom: 10px;
 }
 .side-bar-sets:hover{
     color: rgb(180, 245, 245);
+}
+.side-text{
+    font-size: 14px;
 }
